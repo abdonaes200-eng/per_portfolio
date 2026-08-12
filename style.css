@@ -1,0 +1,487 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:#0f0a1e;
+    color:white;
+     font-family: "Cairo", sans-serif;
+     
+}
+h1{
+    text-align: center;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    font-size: 2.5rem;
+    color:#a78bfa;
+}
+.logo{
+    font-size:20px;
+    color:#a78bfa;
+    font-family: "Cairo", sans-serif;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    background-color: #1a1230;
+    padding:1rem 3rem;
+    border-bottom: 1px solid #2e2350;
+    border-radius: 8px;
+    position: relative;
+}
+
+.nav-links{
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    list-style: none;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.nav-links a{
+    color:#c4b5fd;
+    text-decoration:none;
+    font-size:17px;
+    font-weight:600;
+}
+.nav-links a:hover{
+    color:#ffff;
+}
+
+#about{
+    display:flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: space-between;
+    gap:1.5rem;
+    padding: 6rem 2rem;
+    min-height: 60vh;
+    flex-wrap: wrap;
+}
+
+.about-me-container{
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    text-align:right;
+    gap: 1.2rem;
+    padding:5px 16px;
+    border-radius:8px;
+    flex: 1;
+    min-width: 280px;
+}
+
+.hh2 h2{
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: #a78bfa;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 0.5rem;
+}
+
+.hh2 h2::after{
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    right: 0;
+    width: 100%; 
+    height: 4px;
+    background: linear-gradient(90deg, #a78bfa, #c084fc);
+    border-radius: 10px;
+}
+
+.about-me p{
+    font-size: 1.15rem;
+    line-height: 2;
+    color: #cbd5e1;
+    font-weight: 400;
+}
+
+.about-me p.co{
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #a78bfa;
+    margin: 0.3rem 0;
+}
+
+.about-me-image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1.5;
+    min-width: 320px;
+    position: relative;
+}
+
+.about-me-image img{
+    width: 100%;
+    height: 100%;
+    max-width: 800px;
+    max-height: 800px;
+    object-fit: cover;
+    border-radius: 16px;
+    border: 3px solid #2e2350;
+    box-shadow: 0 0 40px rgba(167, 139, 250, 0.25),
+                0 20px 40px rgba(0, 0, 0, 0.4);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+
+#skills{
+    padding: 6rem 2rem;
+    text-align: right;
+}
+
+#skills h2{
+    font-size: 2.2rem;
+    color:#a78bfa;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+#skills > p{
+    color:#94a3b8;
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: 18px;
+}
+
+#skills > ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    flex-wrap: wrap;
+}
+
+#skills > ul > li{
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #a78bfa;
+    margin-bottom: 1.5rem;
+}
+
+#skills ul ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    min-width: 250px;
+}
+
+#skills ul ul li{
+    font-size: 1rem;
+    font-weight: 500;
+    color: white;
+}
+
+.skill-bar{
+    background-color: #2e2350;
+    height: 10px;
+    border-radius: 20px;
+    margin-top: 0.4rem;
+    margin-bottom: 0.8rem;
+    overflow: hidden;
+    transition: height 0.3s ease;
+}
+
+
+
+.skill-fill{
+    height: 100%;
+    background-color: #a78bfa;
+    border-radius: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.skill-bar:hover .skill-fill{
+    background-color: #c084fc;
+}
+
+
+#projects{
+    padding: 6rem 2rem;
+    text-align: right;
+}
+
+#projects h2{
+    font-size: 2.2rem;
+    color:#a78bfa;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+#projects > p{
+    color:#94a3b8;
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: 18px;
+}
+
+#projects ul{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+#projects ul li{
+    background-color: #1a1230;
+    border: 1px solid #2e2350;
+    border-radius: 8px;
+    padding: 1rem;
+    width: 300px;
+    text-align: center;
+}
+
+#projects ul li img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-top: 1rem;
+}
+
+#projects ul li a{
+    display: inline-block;
+    margin-top: 0.8rem;
+    color: #a78bfa;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+#projects ul li a:hover{
+    color: white;
+    text-decoration: none;
+}
+
+
+#contact{
+    padding: 6rem 2rem;
+}
+
+.contact-layout{
+    display: flex;
+    justify-content: space-between;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.contact-info{
+    flex: 1;
+    min-width: 280px;
+    text-align: right;
+}
+
+.contact-info h2{
+    font-size: 2.2rem;
+    color: #a78bfa;
+    margin-bottom: 1rem;
+}
+
+.contact-info > p{
+    color: #94a3b8;
+    margin-bottom: 2rem;
+}
+
+.contact-items{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.contact-item{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background-color: #1a1230;
+    border: 1px solid #2e2350;
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+.contact-icon{
+    font-size: 1.5rem;
+}
+
+.contact-detail{
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-detail strong{
+    color: white;
+    font-size: 1rem;
+}
+
+.contact-detail span{
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.contact-form{
+    flex: 1;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background-color: #1a1230;
+    border: 1px solid #2e2350;
+    border-radius: 8px;
+    padding: 2rem;
+}
+
+.contact-form input,
+.contact-form textarea{
+    background-color: #0f0a1e;
+    border: 1px solid #2e2350;
+    border-radius: 6px;
+    padding: 0.8rem;
+    color: white;
+    font-family: "Cairo", sans-serif;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    border-color: #a78bfa;
+}
+
+.contact-form textarea{
+    min-height: 120px;
+    resize: vertical;
+}
+
+.contact-form button{
+    background-color: #a78bfa;
+    color: #0f0a1e;
+    border: none;
+    padding: 0.8rem;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover{
+    background-color: #c084fc;
+}
+
+footer{
+    background-color: #1a1230;
+    border-top: 1px solid #2e2350;
+    padding: 2rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 3rem;
+}
+
+.footer-logo{
+    font-size: 1.5rem;
+    color: #a78bfa;
+    font-weight: 700;
+}
+
+.footer-copy{
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.footer-socials{
+    display: flex;
+    gap: 1rem;
+}
+
+.social-btn{
+    background-color: #2e2350;
+    color: white;
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social-btn:hover{
+    background-color: #a78bfa;
+    color: #0f0a1e;
+}
+
+
+/* ===== Hamburger (للموبايل) ===== */
+.hamburger{
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.hamburger .line{
+    width: 25px;
+    height: 3px;
+    background-color: #a78bfa;
+    border-radius: 2px;
+}
+
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+
+    .nav-links{
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        left: 0;
+        background-color: #1a1230;
+        padding: 1.5rem;
+        gap: 1rem;
+        text-align: center;
+        list-style: none;
+        z-index: 999;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+    }
+
+    .nav-links.active{
+        display: flex;
+    }
+
+    .hamburger{
+        display: flex;
+    }
+
+    #about{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-me-container{
+        text-align: center;
+    }
+
+    .about-me-image img{
+        max-width: 100%;
+    }
+
+    #skills > ul{
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .contact-layout{
+        flex-direction: column;
+    }
+}
